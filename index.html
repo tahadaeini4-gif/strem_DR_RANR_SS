@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090707">
+  <title>DR RANR | پخش زنده</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--gold:#e34b55;--gold2:#ff8585;--bg:#090607;--panel:#160d10;--muted:#b9a9aa;--red:#b9162b;--deep:#4b0715}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:#f6f4ee;font-family:"Vazirmatn",Tahoma,sans-serif;min-height:100vh;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% -15%,rgba(185,22,43,.28),transparent 48%),radial-gradient(ellipse at 5% 65%,rgba(120,8,27,.13),transparent 35%),linear-gradient(120deg,transparent 35%,rgba(255,255,255,.018),transparent 70%);z-index:-1}
+    .topline{height:3px;background:linear-gradient(90deg,transparent,#7b1020,#ff6b75,#b9162b,transparent)}
+    header{width:min(1180px,92%);margin:auto;padding:27px 0;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff13}
+    .brand{display:flex;align-items:center;gap:13px}
+    .logo{width:46px;height:46px;border:1px solid #e34b5588;border-radius:14px;display:grid;place-items:center;color:var(--gold2);font-weight:900;font-size:17px;box-shadow:0 0 25px #b9162b35}
+    .brand-name{font-size:18px;font-weight:900;letter-spacing:2px}
+    .brand-sub{font-size:10px;color:var(--muted);letter-spacing:3px;margin-top:1px}
+    nav{display:flex;gap:28px}
+    nav a{color:#c9c7c0;text-decoration:none;font-size:13px;transition:.2s}
+    nav a:hover{color:var(--gold2)}
+    .hero{text-align:center;padding:64px 16px 35px}
+    .eyebrow{color:var(--gold);font-size:12px;letter-spacing:4px;font-weight:700}
+    h1{font-size:clamp(34px,6vw,66px);line-height:1.2;margin:15px 0 12px;font-weight:900;letter-spacing:-1.5px}
+    h1 span{color:var(--gold2);text-shadow:0 0 35px #e34b5545}
+    .intro{color:var(--muted);font-size:14px;line-height:2;margin:0 auto;max-width:570px}
+    .live-wrap{width:min(1000px,92%);margin:22px auto 0}
+    .stream-shell{padding:1px;border-radius:22px;background:linear-gradient(135deg,#ff8585,#6e0d20 28%,#211014 55%,#b9162b);box-shadow:0 25px 90px #000,0 0 55px #b9162b20}
+    .stream-inner{background:#050606;border-radius:21px;padding:13px}
+    .stream-head{display:flex;align-items:center;justify-content:space-between;padding:4px 7px 13px}
+    .stream-title{font-size:13px;font-weight:700;color:#e8e4d9}
+    .live-pill{display:flex;align-items:center;gap:8px;color:#ff7777;font-size:11px;font-weight:800;letter-spacing:1px}
+    .live-dot{width:8px;height:8px;border-radius:50%;background:#ff4545;box-shadow:0 0 12px #ff4545;animation:pulse 1.4s infinite}
+    @keyframes pulse{50%{opacity:.35;transform:scale(.75)}}
+    .video{position:relative;width:100%;aspect-ratio:100/57;overflow:hidden;border-radius:13px;background:#111}
+    .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .below{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:15px 7px 3px;color:var(--muted);font-size:11px}
+    .aparat{color:var(--gold2);text-decoration:none;border:1px solid #e34b5577;border-radius:30px;padding:8px 15px;transition:.2s}
+    .aparat:hover{background:var(--red);color:#fff}
+    .bottom{width:min(1000px,92%);margin:55px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .tile{background:linear-gradient(145deg,#211116,#10090c);border:1px solid #e34b5528;border-radius:16px;padding:20px;text-align:center}
+    .tile strong{display:block;color:var(--gold2);font-size:13px;margin-bottom:7px}
+    .tile span{font-size:11px;color:var(--muted);line-height:1.9}
+    footer{width:min(1180px,92%);margin:55px auto 0;padding:22px 0 28px;border-top:1px solid #ffffff12;text-align:center;color:#777970;font-size:10px;letter-spacing:.5px}
+    footer b{color:var(--gold)}
+    .yalda-decor{display:flex;justify-content:center;align-items:center;gap:22px;margin:0 auto 18px;font-size:clamp(25px,4vw,40px);filter:drop-shadow(0 5px 16px #b9162b55)}
+    .support-wrap{width:min(1000px,92%);margin:28px auto 0;text-align:center}
+    .support-card{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 27px;border-radius:50px;text-decoration:none;color:#fff;font-weight:800;font-size:14px;background:linear-gradient(110deg,#8e1025,#d92740,#8e1025);border:1px solid #ff858577;box-shadow:0 10px 35px #b9162b40;transition:.25s}
+    .support-card:hover{transform:translateY(-3px);box-shadow:0 14px 42px #e326454f}
+    .support-note{display:block;color:var(--muted);font-size:11px;margin-top:10px}
+    .yalda-tag{color:#ff8585;font-size:11px;margin-top:10px;letter-spacing:1px}
+    @media(max-width:620px){header{padding:18px 0}nav{gap:13px}nav a{font-size:11px}.brand-name{font-size:15px}.logo{width:40px;height:40px}.hero{padding-top:48px}.stream-inner{padding:8px}.stream-shell{border-radius:16px}.stream-inner{border-radius:15px}.video{border-radius:9px}.bottom{grid-template-columns:1fr;margin-top:30px}.below{align-items:flex-start;flex-direction:column}.stream-head{padding-bottom:9px}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="brand">
+      <div class="logo">R</div>
+      <div><div class="brand-name">DR RANR</div><div class="brand-sub">OFFICIAL LIVE</div></div>
+    </div>
+    <nav><a href="#live">پخش زنده</a><a href="#support">حمایت</a><a href="https://www.aparat.com/DR_RANR_SS" target="_blank" rel="noopener">کانال آپارات</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="yalda-decor" aria-label="هندوانه و انار"><span>🍉</span><span>🍎</span><span>🍉</span></div>
+      <div class="eyebrow">YALDA NIGHT • WELCOME TO THE SHOW</div>
+      <h1><span>DR_RANR_SS</span></h1>
+      <p class="intro">به شب یلدایی RANR خوش اومدی! کنار ما بمون، پخش زنده رو تماشا کن و بلندترین شب سال رو با حال خوب بگذرون.</p><div class="yalda-tag">🍉 طعم هندوانه، عطر انار، حال‌وهوای یلدا 🍎</div>
+    </section>
+
+    <section class="live-wrap" id="live">
+      <div class="stream-shell">
+        <div class="stream-inner">
+          <div class="stream-head">
+            <div class="stream-title">پخش زنده رسمی DR RANR</div>
+            <div class="live-pill"><span class="live-dot"></span> LIVE STREAM</div>
+          </div>
+          <div class="video">
+            <iframe
+              src="https://www.aparat.com/embed/live/DR_RANR_SS"
+              title="پخش زنده DR RANR در آپارات"
+              scrolling="no"
+              allow="autoplay; fullscreen"
+              allowfullscreen
+              webkitallowfullscreen
+              mozallowfullscreen>
+            </iframe>
+          </div>
+          <div class="below">
+            <span>برای تماشای بهتر، صفحه را در حالت تمام‌صفحه باز کن.</span>
+            <a class="aparat" href="https://www.aparat.com/DR_RANR_SS" target="_blank" rel="noopener">مشاهده در آپارات ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="support-wrap" id="support">
+      <a class="support-card" href="https://reymit.ir/dr_ranr_ss" target="_blank" rel="noopener">❤️ حمایت از DR RANR <span>↗</span></a>
+      <span class="support-note">با حمایتت به ادامه فعالیت و بهتر شدن استریم کمک می‌کنی.</span>
+    </section>
+
+  </main>
+
+  <footer>🍉 شب یلدات مبارک · POWERED BY <b>DR RANR</b> · ALL RIGHTS RESERVED 🍎</footer>
+</body>
+</html>
